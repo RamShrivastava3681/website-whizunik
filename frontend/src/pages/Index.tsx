@@ -58,7 +58,7 @@ const Index = () => {
             </ul>
 
             <div className="mt-12 md:mt-14">
-              <ProductShot screen={screens.dashboard} priority />
+              <ProductShot screen={screens.dashboard} priority cropOnMobile />
             </div>
           </div>
         </section>
